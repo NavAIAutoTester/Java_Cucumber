@@ -20,6 +20,7 @@ public class CucumberHooks {
 
   @Before(value = "@needs_clean_context", order = 1)
   public void beforeTagged(Scenario scenario) {
+    System.out.println("I am Before tagged");
     ScenarioContext.get().put("taggedBefore", true);
   }
 
@@ -33,11 +34,13 @@ public class CucumberHooks {
 
   @BeforeStep
   public void beforeStep(Scenario scenario) {
+    System.out.println("I am Before step");
     // Lightweight logging; avoid noise in CI by removing or using a logger
   }
 
   @AfterStep
   public void afterStep(Scenario scenario) {
+    System.out.println("I am After step");
     // Placeholder: attach screenshots here on failure, etc.
   }
 }

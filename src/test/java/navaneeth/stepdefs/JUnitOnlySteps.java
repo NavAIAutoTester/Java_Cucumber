@@ -16,6 +16,7 @@ public class JUnitOnlySteps {
 
   @Then("JUnit demo result is {int}")
   public void junit_demo_result_is(int expected) {
+
     assertEquals(expected, ScenarioContext.get().getLastResult());
   }
 }

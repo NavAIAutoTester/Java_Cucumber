@@ -17,6 +17,7 @@ public class OutlineAndDocStringSteps {
   @Given("promo code is:")
   public void promo_code_is(String docString) {
     String code = docString.trim();
+      System.out.println(code);
     ScenarioContext.get().put("promo", code);
   }
 
